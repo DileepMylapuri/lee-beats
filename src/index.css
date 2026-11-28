@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "tailwindcss";
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+/* progress and volume bars: a thin line with a round handle, coloured on hover */
+.slider {
+    --fill-color: #fff;
+    appearance: none;
+    height: 16px;
+    background: linear-gradient(to right, var(--fill-color) var(--fill), #4d4d4d var(--fill)) center / 100% 4px no-repeat;
+    cursor: pointer;
+    touch-action: none;
+}
+
+.slider:hover,
+.slider:focus-visible {
+    --fill-color: #a78bfa;
+}
+
+.slider::-webkit-slider-thumb {
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #fff;
+}
+
+.slider::-moz-range-thumb {
+    width: 12px;
+    height: 12px;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+}
